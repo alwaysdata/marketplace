@@ -13,4 +13,6 @@
 
 set -e
 
-wget -O- --no-hsts https://github.com/PrivateBin/PrivateBin/archive/refs/tags/2.0.6.tar.gz | tar -xz --strip-components=1
+export PRIVATEBIN_VERSION=2.1.0
+
+wget -O- --no-hsts https://github.com/PrivateBin/PrivateBin/archive/refs/tags/$PRIVATEBIN_VERSION.tar.gz | tar -xz --strip-components=1
