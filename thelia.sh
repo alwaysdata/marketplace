@@ -5,6 +5,8 @@
 #     type: php
 #     path: '{INSTALL_PATH_RELATIVE}/default/public'
 #     php_version: '8.3'
+#     php_ini: |
+#         memory_limit=512M
 # database:
 #     type: mysql
 # requirements:
