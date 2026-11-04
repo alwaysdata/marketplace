@@ -29,7 +29,7 @@ sed -i "s|DB_PASSWORD=|DB_PASSWORD=$DATABASE_PASSWORD|" bagisto/.env
 
 # Install
 cd bagisto
-php artisan bagisto:install --skip-admin-creation
+php artisan bagisto:install
 
 # Clean install environment
 cd
