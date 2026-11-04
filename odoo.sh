@@ -12,14 +12,16 @@
 
 set -e
 
-# https://www.odoo.com/documentation/19.0/administration/install/source.html
-# https://www.odoo.com/documentation/19.0/administration/on_premise/deploy.html#builtin-server
-# https://www.odoo.com/documentation/19.0/developer/reference/cli.html
+export ODOO_VERSION=20.0
 
-export PYTHON_VERSION=3.13
+# https://www.odoo.com/documentation/$ODOO_VERSION/administration/install/source.html
+# https://www.odoo.com/documentation/$ODOO_VERSION/administration/on_premise/deploy.html#builtin-server
+# https://www.odoo.com/documentation/$ODOO_VERSION/developer/reference/cli.html
+
+export PYTHON_VERSION=3.14
 export NODEJS_VERSION=24
 
-git clone -b 19.0 --depth 1 https://github.com/odoo/odoo.git .
+git clone -b $ODOO_VERSION --depth 1 https://github.com/odoo/odoo.git .
 
 npm install -g rtlcss
 
