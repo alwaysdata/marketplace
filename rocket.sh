@@ -17,7 +17,7 @@ set -e
 
 cargo init
 
-echo 'rocket = "0.5.1"' >> Cargo.toml
+echo 'rocket = "0.5.2"' >> Cargo.toml
 
 cat << EOF > src/main.rs
 #[macro_use] extern crate rocket;
