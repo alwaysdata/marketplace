@@ -24,7 +24,7 @@
 
 set -e
 
-export POCKETBASE_VERSION=0.40.4
+export POCKETBASE_VERSION=0.40.6
 
 # https://pocketbase.io/docs/
 
