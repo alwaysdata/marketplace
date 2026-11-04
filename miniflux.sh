@@ -25,10 +25,12 @@
 
 set -e
 
+export MINIFLUX_VERSION=2.3.5
+
 # https://miniflux.app/docs/binary_installation.html
 
 # Download
-wget  --no-hsts -O miniflux https://github.com/miniflux/v2/releases/download/2.3.3/miniflux-linux-amd64
+wget  --no-hsts -O miniflux https://github.com/miniflux/v2/releases/download/$MINIFLUX_VERSION/miniflux-linux-amd64
 chmod +x miniflux
 
 # Configuration
