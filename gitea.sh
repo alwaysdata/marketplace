@@ -14,7 +14,7 @@
 
 set -e
 
-export GITEA_VERSION=28.1.0
+export GITEA_VERSION=28.3.0
 
 # https://docs.gitea.io/en-us/install-from-binary/
 
