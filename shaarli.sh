@@ -37,7 +37,7 @@
 
 set -e
 
-export SHAARLI_VERSION=v0.16.9
+export SHAARLI_VERSION=v0.16.10
 
 # https://shaarli.readthedocs.io/en/latest/Server-configuration.html
 
