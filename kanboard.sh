@@ -12,7 +12,7 @@
 
 set -e
 
-export KANBOARD_VERSION=v1.2.54
+export KANBOARD_VERSION=v1.2.57
 
 # https://docs.kanboard.org/v1/admin/requirements/
 # Download
