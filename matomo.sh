@@ -31,8 +31,8 @@
 
 set -e
 
-export MATOMO_VERSION=5.14.2
-export EXTRATOOLS_VERSION=5.3.0
+export MATOMO_VERSION=5.14.3
+export EXTRATOOLS_VERSION=5.4.5
 
 # https://matomo.org/faq/on-premise/matomo-requirements/
 # Download
@@ -51,3 +51,5 @@ php console config:set 'ExtraTools.db_backup_path="path/tmp"'
 php console matomo:install --db-username="$DATABASE_USERNAME" --db-pass="$DATABASE_PASSWORD" --db-host="$DATABASE_HOST" --db-name="$DATABASE_NAME" --first-user="$FORM_ADMIN_USERNAME" --first-user-email="$FORM_EMAIL" --first-user-pass="$FORM_ADMIN_PASSWORD" --do-not-drop-db --force || true
 
 php console site:add --name=mysite --urls="https://$USER.$RESELLER_DOMAIN" ||true
+
+## ExtraTools is not compatible with Matomo 6: https://plugins.matomo.org/ExtraTools#description / https://github.com/Digitalist-Open-Cloud/Matomo-Plugin-ExtraTools/issues/80
