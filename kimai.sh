@@ -37,7 +37,7 @@
 
 set -e
 
-export KIMAI_VERSION=2.71.0
+export KIMAI_VERSION=2.74.0
 
 # https://www.kimai.org/documentation/installation.html
 
