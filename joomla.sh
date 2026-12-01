@@ -41,7 +41,7 @@
 
 set -e
 
-export JOOMLA_VERSION="6-2-0"
+export JOOMLA_VERSION="6-2-1"
 
 # https://manual.joomla.org/docs/next/get-started/technical-requirements/
 # https://docs-core.sandbox.joomla.org/user-manual/command-line-interface/command-line-interface-joomla-cli-installation
