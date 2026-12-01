@@ -18,7 +18,7 @@
 
 set -e
 
-export LYCHEE_VERSION=v7.12.1
+export LYCHEE_VERSION=v7.13.0
 
 # https://lycheeorg.dev/docs/#server-requirements
 ad_install_pecl imagick
