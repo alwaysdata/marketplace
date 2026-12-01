@@ -27,12 +27,12 @@
 #         label:
 #             en: Administrator password
 #             fr: Mot de passe de l'administrateur
-#         min_length: 6
+#         min_length: 12
 #         max_length: 255
 
 set -e
 
-export SPIP_VERSION=v4.4.28
+export SPIP_VERSION=v4.4.32
 
 # Requirements: https://www.spip.net/en_article7023.html
 # https://www.spip.net/fr_article6500.html
