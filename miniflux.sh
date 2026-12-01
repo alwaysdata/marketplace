@@ -25,7 +25,7 @@
 
 set -e
 
-export MINIFLUX_VERSION=2.3.5
+export MINIFLUX_VERSION=2.3.6
 
 # https://miniflux.app/docs/binary_installation.html
 
