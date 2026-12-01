@@ -48,7 +48,7 @@
 
 set -e
 
-export WALLABAG_VERSION=2.6.15
+export WALLABAG_VERSION=2.6.19
 
 # https://doc.wallabag.org/en/admin/installation/requirements
 
