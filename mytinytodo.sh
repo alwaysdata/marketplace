@@ -13,7 +13,7 @@
 
 set -e
 
-export MYTINYTODO_VERSION=v1.8.6
+export MYTINYTODO_VERSION=v1.8.7
 
 # Download
 wget -O- --no-hsts https://github.com/maxpozdeev/mytinytodo/releases/download/$MYTINYTODO_VERSION/mytinytodo-$MYTINYTODO_VERSION.tar.gz| tar -xz --strip-components=1
