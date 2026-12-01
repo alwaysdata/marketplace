@@ -13,7 +13,7 @@
 
 set -e
 
-VERSION=3.8
+VERSION=4
 
 # Create virtualenv
 python -m venv env
