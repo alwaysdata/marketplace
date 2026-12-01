@@ -50,13 +50,13 @@
 
 set -e
 
-export PRESTASHOP_VERSION="8.2.8"
+export PRESTASHOP_VERSION=8.2.9
 
 # https://devdocs.prestashop-project.org/8/basics/installation/system-requirements/
 # https://devdocs.prestashop-project.org/8/basics/installation/advanced/install-from-cli/
 
 # Download
-wget -O- --no-hsts https://github.com/PrestaShop/PrestaShop/releases/download/8.2.8/prestashop_$PRESTASHOP_VERSION.zip | bsdtar --strip-components=0 -xf -
+wget -O- --no-hsts https://github.com/PrestaShop/PrestaShop/releases/download/$PRESTASHOP_VERSION/prestashop_$PRESTASHOP_VERSION.zip | bsdtar --strip-components=0 -xf -
 
 unzip -o prestashop.zip
 rm prestashop.zip
