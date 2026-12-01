@@ -14,7 +14,7 @@
 
 set -e
 
-export FORGEJO_VERSION=17.0.1
+export FORGEJO_VERSION=17.0.2
 
 # Download
 wget --no-hsts -O forgejo https://codeberg.org/forgejo/forgejo/releases/download/v$FORGEJO_VERSION/forgejo-$FORGEJO_VERSION-linux-amd64
