@@ -26,9 +26,11 @@
 
 set -e
 
+export JIRAFEAU_VERSION=4.8.0
+
 # Download
 
-wget -O- --no-hsts https://gitlab.com/jirafeau/Jirafeau/-/archive/4.7.2/Jirafeau-4.7.2.tar.gz | tar -xz --strip-components=1
+wget -O- --no-hsts https://gitlab.com/jirafeau/Jirafeau/-/archive/$JIRAFEAU_VERSION/Jirafeau-$JIRAFEAU_VERSION.tar.gz | tar -xz --strip-components=1
 
 # Configuration
 cp lib/config.original.php lib/config.local.php
