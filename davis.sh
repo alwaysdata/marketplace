@@ -34,7 +34,7 @@
 
 set -e
 
-export DAVIS_VERSION=v5.6.3
+export DAVIS_VERSION=v5.6.4
 
 # Install
 
