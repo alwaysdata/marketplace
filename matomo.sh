@@ -32,7 +32,7 @@
 set -e
 
 export MATOMO_VERSION=5.14.3
-export EXTRATOOLS_VERSION=5.4.5
+export EXTRATOOLS_VERSION=5.4.9
 
 # https://matomo.org/faq/on-premise/matomo-requirements/
 # Download
