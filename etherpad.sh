@@ -16,7 +16,7 @@
 
 set -e
 
-export ETHERPAD_VERSION=3.3.22
+export ETHERPAD_VERSION=3.3.24
 
 # https://github.com/ether/etherpad-lite#installation
 
