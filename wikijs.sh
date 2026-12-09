@@ -23,7 +23,7 @@
 
 set -e
 
-export WIKIJS_VERSION=3.7.0
+export WIKIJS_VERSION=3.9.0
 
 # https://docs.js.wiki/setup/requirements
 # https://docs.js.wiki/setup/installation#install-on-host
