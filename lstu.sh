@@ -24,7 +24,7 @@ export PERL_MM_OPT="INSTALL_BASE=${INSTALL_PATH%/}/perl5"
 
 # Use http://search.cpan.org/dist/App-cpanminus instead of cpan installer
 # for automation
-curl -L http://cpanmin.us | perl - --self-upgrade
+curl -L https://cpanmin.us | perl - --self-upgrade
 
 # Install Carton package manager
 cpan -f Carton

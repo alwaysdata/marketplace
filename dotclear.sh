@@ -36,7 +36,7 @@ set -e
 # https://dotclear.org/documentation/2.0/admin/install
 
 # Download
-wget -O- --no-hsts http://download.dotclear.org/latest.tar.gz | tar -xz --strip-components=2
+wget -O- --no-hsts https://download.dotclear.org/latest.tar.gz | tar -xz --strip-components=2
 
 # Configuration
 cp inc/config.php.in inc/config.php
